@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": "https://github.com/bluetouff/compatair",
+  "serverVersion": "2.1.0",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "f4ab24d8fb14248498d7bfa6c31e4fa92f812c61b9932ce0c6b99096694ece8a"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "ca9943962c21b14b9a58e169faaaf6521c714c9083243acbe8a87b35415f4994"
+    },
+    {
+      "path": "examples/compatibility-result.json",
+      "sha256": "7d8e291211a87db6861ac7074396082e1c459afd834b3f2cddec88f65ad05ff9"
+    },
+    {
+      "path": "package.json",
+      "sha256": "4758eddc84389f83bcd6ae67a0cc73985680e170670bbb131275d75754eef038"
+    },
+    {
+      "path": "schemas/airgraph.schema.json",
+      "sha256": "c5b097eda03371908c95e5dc7b5fa0c94711c764cb50e893f89f0b0a9d30df10"
+    },
+    {
+      "path": "schemas/compatibility-receipt.schema.json",
+      "sha256": "619cc15d34bf3a2fb3cdf63f17dbe53c5e96b1023912e72c251f891c5c8ce2f6"
+    },
+    {
+      "path": "schemas/result.schema.json",
+      "sha256": "a15fb3b9a5923b1c6145e4e025b5d813e6dab215c2097f7aab6ba1e3d2523663"
+    },
+    {
+      "path": "server.json",
+      "sha256": "ee9f259a849b85d29640688f3264d37795db3b299232015dd78f64ff648b23d7"
+    },
+    {
+      "path": "tests/verify-contracts.mjs",
+      "sha256": "21a4ff2c2e9ce15bd1be33c25530cc5447e0d54a3e8243a970d23b83ad8f3724"
+    },
+    {
+      "path": "ucp/README.md",
+      "sha256": "a8d0a3b48d07e4fff7381fa7382fb95b9fb87525f9e531ece64f49230395dc90"
+    },
+    {
+      "path": "ucp/SECURITY.md",
+      "sha256": "e32a90681e25437ba4aae1ad1cd6694f0d4d6d85adf9f53a64aab7f32b3968ac"
+    },
+    {
+      "path": "ucp/examples/evaluate-request.json",
+      "sha256": "80e894c2640131df91e12cc0502749ac857f743d028f01b7a47d300647854822"
+    },
+    {
+      "path": "ucp/examples/evaluate-response.json",
+      "sha256": "48923f7af57923f9b40bed9ca7d9179d7b5022ea5a0eae51c0e623625554c851"
+    },
+    {
+      "path": "ucp/openapi.json",
+      "sha256": "80f66ade74897a31f45628e0c59e7f65e3fd2e191b6a5706bcac38efb6d6e71e"
+    },
+    {
+      "path": "ucp/openrpc.json",
+      "sha256": "4b73527d81211f1684665544d8cbcd86c80aafd83e1079a367b36d7a37a4d21a"
+    },
+    {
+      "path": "ucp/schemas/compatibility.schema.json",
+      "sha256": "67bf3e1d0f51dd997a693f9fdc169b27af6bb02f34d13efa508284e08399e71d"
+    },
+    {
+      "path": "ucp/tests/verify-contracts.mjs",
+      "sha256": "695faff33a6b7436caaf37d9c159a0db4b8f2a8ad835199ad627784db853659f"
+    }
+  ]
+}
