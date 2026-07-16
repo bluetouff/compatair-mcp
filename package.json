@@ -2,8 +2,9 @@
   "name": "@compatair/mcp-contracts",
   "version": "0.1.0",
   "private": false,
+  "license": "UNLICENSED",
   "type": "module",
   "scripts": {
-    "test": "node --test tests/verify-contracts.mjs"
+    "test": "node --test tests/verify-contracts.mjs ucp/tests/verify-contracts.mjs"
   }
 }
