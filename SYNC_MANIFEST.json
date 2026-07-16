@@ -33,7 +33,7 @@
     },
     {
       "path": "server.json",
-      "sha256": "ee9f259a849b85d29640688f3264d37795db3b299232015dd78f64ff648b23d7"
+      "sha256": "5a881bbb49d3dc4c2d98c4d39493d24fd46e7fca72fbb8fb8e9f321bba9962e7"
     },
     {
       "path": "tests/verify-contracts.mjs",
